@@ -1,0 +1,842 @@
+[
+  {
+    "ID":1,
+    "Ukrainian":"гнучка розробка (аджайл)",
+    "English":"agile",
+    "German":"agil",
+    "Notes":"Підхід до гнучкого управління проєктами"
+  },
+  {
+    "ID":2,
+    "Ukrainian":"скрам-методологія",
+    "English":"scrum",
+    "German":"Scrum",
+    "Notes":"Фреймворк для командної роботи в agile"
+  },
+  {
+    "ID":3,
+    "Ukrainian":"канбан-дошка",
+    "English":"kanban board",
+    "German":"Kanban-Tafel",
+    "Notes":"Візуальна дошка з колонками задач"
+  },
+  {
+    "ID":4,
+    "Ukrainian":"ітерація (спринт)",
+    "English":"sprint",
+    "German":"Sprint",
+    "Notes":"Короткий цикл розробки з фіксованою тривалістю"
+  },
+  {
+    "ID":5,
+    "Ukrainian":"список завдань (беклог)",
+    "English":"backlog",
+    "German":"Backlog",
+    "Notes":"Пріоритизований список вимог і задач"
+  },
+  {
+    "ID":6,
+    "Ukrainian":"беклог спринту",
+    "English":"sprint backlog",
+    "German":"Sprint-Backlog",
+    "Notes":"Завдання, обрані в роботу на спринт"
+  },
+  {
+    "ID":7,
+    "Ukrainian":"історія користувача",
+    "English":"user story",
+    "German":"User Story",
+    "Notes":"Опис вимоги з точки зору користувача"
+  },
+  {
+    "ID":8,
+    "Ukrainian":"власник продукту",
+    "English":"product owner",
+    "German":"Product Owner",
+    "Notes":"Відповідає за цінність і пріоритети продукту"
+  },
+  {
+    "ID":9,
+    "Ukrainian":"скрам-майстер",
+    "English":"scrum master",
+    "German":"Scrum Master",
+    "Notes":"Відповідає за процес і усунення перешкод"
+  },
+  {
+    "ID":10,
+    "Ukrainian":"команда розробки",
+    "English":"development team",
+    "German":"Entwicklungsteam",
+    "Notes":"Кросфункціональна команда, що створює продукт"
+  },
+  {
+    "ID":11,
+    "Ukrainian":"зустріч-ретроспектива",
+    "English":"sprint retrospective",
+    "German":"Sprint-Retrospektive",
+    "Notes":"Аналіз результатів спринту та покращень"
+  },
+  {
+    "ID":12,
+    "Ukrainian":"планування спринту",
+    "English":"sprint planning",
+    "German":"Sprint-Planung",
+    "Notes":"Зустріч для вибору задач на спринт"
+  },
+  {
+    "ID":13,
+    "Ukrainian":"щоденний стендап",
+    "English":"daily stand-up",
+    "German":"Daily Stand-up",
+    "Notes":"Короткий щоденний синк команди"
+  },
+  {
+    "ID":14,
+    "Ukrainian":"інкремент продукту",
+    "English":"product increment",
+    "German":"Produktinkrement",
+    "Notes":"Нова завершена частина функціоналу"
+  },
+  {
+    "ID":15,
+    "Ukrainian":"дорожня карта продукту",
+    "English":"product roadmap",
+    "German":"Produkt-Roadmap",
+    "Notes":"Стратегічний план розвитку продукту"
+  },
+  {
+    "ID":16,
+    "Ukrainian":"зацікавлена сторона",
+    "English":"stakeholder",
+    "German":"Stakeholder",
+    "Notes":"Особа чи група, що має інтерес до проєкту"
+  },
+  {
+    "ID":17,
+    "Ukrainian":"реліз версії",
+    "English":"product release",
+    "German":"Produkt-Release",
+    "Notes":"Випуск нової версії для користувачів"
+  },
+  {
+    "ID":18,
+    "Ukrainian":"розгортання застосунку",
+    "English":"application deployment",
+    "German":"Anwendungsbereitstellung",
+    "Notes":"Перенесення коду в середовище виконання"
+  },
+  {
+    "ID":19,
+    "Ukrainian":"клієнтська частина (фронтенд)",
+    "English":"frontend",
+    "German":"Benutzeroberfläche \/ Frontend",
+    "Notes":"Інтерфейс та логіка на боці користувача"
+  },
+  {
+    "ID":20,
+    "Ukrainian":"серверна частина (бекенд)",
+    "English":"backend",
+    "German":"Backend",
+    "Notes":"Логіка, бізнес-правила і робота з даними на сервері"
+  },
+  {
+    "ID":21,
+    "Ukrainian":"повний стек розробки",
+    "English":"full stack development",
+    "German":"Full-Stack-Entwicklung",
+    "Notes":"Робота одночасно з клієнтською й серверною частинами"
+  },
+  {
+    "ID":22,
+    "Ukrainian":"інтерфейс прикладного програмування",
+    "English":"application programming interface",
+    "German":"Programmierschnittstelle",
+    "Notes":"Спосіб, яким системи взаємодіють одна з одною"
+  },
+  {
+    "ID":23,
+    "Ukrainian":"система керування версіями",
+    "English":"version control system",
+    "German":"Versionskontrollsystem",
+    "Notes":"Інструмент для відстеження змін у коді"
+  },
+  {
+    "ID":24,
+    "Ukrainian":"гілка розробки",
+    "English":"development branch",
+    "German":"Entwicklungszweig",
+    "Notes":"Окрема лінія змін у репозиторії"
+  },
+  {
+    "ID":25,
+    "Ukrainian":"запит на злиття",
+    "English":"merge request \/ pull request",
+    "German":"Merge Request",
+    "Notes":"Запит на включення змін з гілки в основну"
+  },
+  {
+    "ID":26,
+    "Ukrainian":"злиття гілок",
+    "English":"code merge",
+    "German":"Code-Merge",
+    "Notes":"Об’єднання змін з різних гілок"
+  },
+  {
+    "ID":27,
+    "Ukrainian":"безперервна інтеграція",
+    "English":"continuous integration",
+    "German":"Kontinuierliche Integration",
+    "Notes":"Часте об’єднання змін у спільну кодову базу"
+  },
+  {
+    "ID":28,
+    "Ukrainian":"безперервне постачання",
+    "English":"continuous delivery",
+    "German":"Kontinuierliche Auslieferung",
+    "Notes":"Автоматизоване виведення змін до середовища"
+  },
+  {
+    "ID":29,
+    "Ukrainian":"культура DevOps",
+    "English":"DevOps culture",
+    "German":"DevOps-Kultur",
+    "Notes":"Співпраця розробки й операційних команд"
+  },
+  {
+    "ID":30,
+    "Ukrainian":"контейнерні застосунки",
+    "English":"containerized applications",
+    "German":"Containerisierte Anwendungen",
+    "Notes":"Програми, що працюють у контейнерах"
+  },
+  {
+    "ID":31,
+    "Ukrainian":"платформа контейнеризації",
+    "English":"container platform",
+    "German":"Containerplattform",
+    "Notes":"Середовище для запуску контейнерів"
+  },
+  {
+    "ID":32,
+    "Ukrainian":"оркестрація контейнерів",
+    "English":"container orchestration",
+    "German":"Container-Orchestrierung",
+    "Notes":"Керування багатьма контейнерами в кластері"
+  },
+  {
+    "ID":33,
+    "Ukrainian":"хмарна інфраструктура",
+    "English":"cloud infrastructure",
+    "German":"Cloud-Infrastruktur",
+    "Notes":"Обчислювальні ресурси в хмарі"
+  },
+  {
+    "ID":34,
+    "Ukrainian":"модель «програмне як сервіс»",
+    "English":"software as a service",
+    "German":"Software as a Service",
+    "Notes":"Доступ до ПЗ через інтернет за підпискою"
+  },
+  {
+    "ID":35,
+    "Ukrainian":"модель «платформа як сервіс»",
+    "English":"platform as a service",
+    "German":"Platform as a Service",
+    "Notes":"Надання платформи для розробки як сервісу"
+  },
+  {
+    "ID":36,
+    "Ukrainian":"модель «інфраструктура як сервіс»",
+    "English":"infrastructure as a service",
+    "German":"Infrastructure as a Service",
+    "Notes":"Надавання серверів, мережі й сховищ як сервісу"
+  },
+  {
+    "ID":37,
+    "Ukrainian":"електронне навчання",
+    "English":"e-learning",
+    "German":"E-Learning",
+    "Notes":"Навчання з використанням цифрових технологій"
+  },
+  {
+    "ID":38,
+    "Ukrainian":"змішане (гібридне) навчання",
+    "English":"blended learning",
+    "German":"Blended Learning",
+    "Notes":"Поєднання онлайн і очного формату"
+  },
+  {
+    "ID":39,
+    "Ukrainian":"дистанційна освіта",
+    "English":"distance education",
+    "German":"Fernunterricht \/ Fernstudium",
+    "Notes":"Навчання без фізичної присутності"
+  },
+  {
+    "ID":40,
+    "Ukrainian":"онлайн-курс",
+    "English":"online course",
+    "German":"Online-Kurs",
+    "Notes":"Структурована програма навчання в інтернеті"
+  },
+  {
+    "ID":41,
+    "Ukrainian":"вебзастосунок",
+    "English":"web application",
+    "German":"Webanwendung",
+    "Notes":"Програма, що працює через браузер"
+  },
+  {
+    "ID":42,
+    "Ukrainian":"односторінковий вебзастосунок",
+    "English":"single-page application",
+    "German":"Einseitige Webanwendung",
+    "Notes":"Вебзастосунок, що динамічно оновлює одну сторінку"
+  },
+  {
+    "ID":43,
+    "Ukrainian":"багатосторінковий вебсайт",
+    "English":"multi-page website",
+    "German":"Mehrseitige Website",
+    "Notes":"Класичний сайт із кількома сторінками"
+  },
+  {
+    "ID":44,
+    "Ukrainian":"клієнт–серверна модель",
+    "English":"client-server model",
+    "German":"Client-Server-Modell",
+    "Notes":"Схема взаємодії клієнта і сервера"
+  },
+  {
+    "ID":45,
+    "Ukrainian":"протокол обміну гіпертекстом",
+    "English":"hypertext transfer protocol",
+    "German":"Hypertext-Übertragungsprotokoll",
+    "Notes":"Стандарт передачі даних у вебі"
+  },
+  {
+    "ID":46,
+    "Ukrainian":"формат структурованих даних",
+    "English":"structured data format",
+    "German":"Strukturiertes Datenformat",
+    "Notes":"Формат для зберігання та передавання даних"
+  },
+  {
+    "ID":47,
+    "Ukrainian":"запит до вебсервера",
+    "English":"web server request",
+    "German":"Webserver-Anfrage",
+    "Notes":"Звернення клієнта до сервера по ресурс"
+  },
+  {
+    "ID":48,
+    "Ukrainian":"відповідь вебсервера",
+    "English":"web server response",
+    "German":"Webserver-Antwort",
+    "Notes":"Дані, які сервер повертає клієнту"
+  },
+  {
+    "ID":49,
+    "Ukrainian":"код результату запиту",
+    "English":"request status code",
+    "German":"Statuscode der Anfrage",
+    "Notes":"Числовий код успішності або помилки"
+  },
+  {
+    "ID":50,
+    "Ukrainian":"сервер для обробки запитів",
+    "English":"request handling server",
+    "German":"Server zur Anfrageverarbeitung",
+    "Notes":"Програма, що приймає й опрацьовує запити"
+  },
+  {
+    "ID":51,
+    "Ukrainian":"таблична база даних",
+    "English":"relational data store",
+    "German":"Relationaler Datenspeicher",
+    "Notes":"Сховище даних у вигляді пов’язаних таблиць"
+  },
+  {
+    "ID":52,
+    "Ukrainian":"документно-орієнтоване сховище",
+    "English":"document-oriented data store",
+    "German":"Dokumentenorientierter Datenspeicher",
+    "Notes":"База даних, де зберігаються документи\/об’єкти"
+  },
+  {
+    "ID":53,
+    "Ukrainian":"проміжний шар доступу до БД",
+    "English":"data access layer",
+    "German":"Datenschicht",
+    "Notes":"Логіка роботи з базою даних"
+  },
+  {
+    "ID":54,
+    "Ukrainian":"проміжне зберігання в пам’яті",
+    "English":"in-memory cache",
+    "German":"Zwischenspeicher im Arbeitsspeicher",
+    "Notes":"Дані для швидкого доступу без повторних обчислень"
+  },
+  {
+    "ID":55,
+    "Ukrainian":"черга обробки повідомлень",
+    "English":"message processing queue",
+    "German":"Warteschlange für Nachrichten",
+    "Notes":"Асинхронна передача задач між сервісами"
+  },
+  {
+    "ID":56,
+    "Ukrainian":"журнал технічних подій",
+    "English":"technical event log",
+    "German":"Technisches Ereignisprotokoll",
+    "Notes":"Запис помилок, попереджень, сервісних подій"
+  },
+  {
+    "ID":57,
+    "Ukrainian":"система моніторингу сервісів",
+    "English":"service monitoring system",
+    "German":"System zur Dienstüberwachung",
+    "Notes":"Відстежує доступність та стан сервісів"
+  },
+  {
+    "ID":58,
+    "Ukrainian":"система з великим навантаженням",
+    "English":"high-load software system",
+    "German":"Software-Hochlastsystem",
+    "Notes":"Обробляє дуже багато одночасних запитів"
+  },
+  {
+    "ID":59,
+    "Ukrainian":"можливість масштабування",
+    "English":"ability to scale",
+    "German":"Fähigkeit zur Skalierung",
+    "Notes":"Здатність системи збільшувати ресурси"
+  },
+  {
+    "ID":60,
+    "Ukrainian":"стійкість до відмов",
+    "English":"system fault tolerance",
+    "German":"Fehlertoleranz des Systems",
+    "Notes":"Працює навіть за часткових збоїв"
+  },
+  {
+    "ID":61,
+    "Ukrainian":"перевірка окремих функцій",
+    "English":"unit-level testing",
+    "German":"Testen auf Funktionsebene",
+    "Notes":"Тестування дрібних одиниць коду"
+  },
+  {
+    "ID":62,
+    "Ukrainian":"перевірка взаємодії модулів",
+    "English":"integration-level testing",
+    "German":"Testen der Modulzusammenarbeit",
+    "Notes":"Перевірка взаємодії компонентів"
+  },
+  {
+    "ID":63,
+    "Ukrainian":"перевірка всієї системи",
+    "English":"full system testing",
+    "German":"Gesamtsystemtest",
+    "Notes":"Оцінка роботи застосунку як цілого"
+  },
+  {
+    "ID":64,
+    "Ukrainian":"перевірка на старі помилки",
+    "English":"regression testing",
+    "German":"Regressionstest",
+    "Notes":"Чи не з’явилися знову вже виправлені баги"
+  },
+  {
+    "ID":65,
+    "Ukrainian":"автоматично керовані тести",
+    "English":"script-driven testing",
+    "German":"Skriptgesteuerte Tests",
+    "Notes":"Тести, що виконуються автоматично"
+  },
+  {
+    "ID":66,
+    "Ukrainian":"ручна перевірка програмного забезпечення",
+    "English":"manual software testing",
+    "German":"Manuelles Testen von Software",
+    "Notes":"Тестування без автоматизації"
+  },
+  {
+    "ID":67,
+    "Ukrainian":"сценарій перевірки",
+    "English":"detailed test case",
+    "German":"Detaillierter Testfall",
+    "Notes":"Опис кроків тесту й очікуваних результатів"
+  },
+  {
+    "ID":68,
+    "Ukrainian":"план перевірки системи",
+    "English":"overall test plan",
+    "German":"Gesamtprüfplan",
+    "Notes":"Стратегія, обсяг та етапи тестування"
+  },
+  {
+    "ID":69,
+    "Ukrainian":"помилка в коді",
+    "English":"software defect",
+    "German":"Softwarefehler",
+    "Notes":"Невідповідність очікуваній поведінці"
+  },
+  {
+    "ID":70,
+    "Ukrainian":"система фіксації помилок",
+    "English":"defect tracking system",
+    "German":"System zur Fehlerverfolgung",
+    "Notes":"Інструмент для реєстрації й контролю багів"
+  },
+  {
+    "ID":71,
+    "Ukrainian":"комплекс заходів безпеки",
+    "English":"information security measures",
+    "German":"Maßnahmen der Informationssicherheit",
+    "Notes":"Процедури захисту інформації"
+  },
+  {
+    "ID":72,
+    "Ukrainian":"перевірка особи користувача",
+    "English":"user identity verification",
+    "German":"Überprüfung der Benutzeridentität",
+    "Notes":"Крок підтвердження, що це саме той користувач"
+  },
+  {
+    "ID":73,
+    "Ukrainian":"перевірка прав доступу",
+    "English":"access rights check",
+    "German":"Prüfung der Zugriffsrechte",
+    "Notes":"Чи має користувач право виконати дію"
+  },
+  {
+    "ID":74,
+    "Ukrainian":"перетворення даних у захищений вигляд",
+    "English":"data encryption process",
+    "German":"Prozess der Datenverschlüsselung",
+    "Notes":"Дані стають непридатними без ключа"
+  },
+  {
+    "ID":75,
+    "Ukrainian":"копія даних для відновлення",
+    "English":"data backup copy",
+    "German":"Datensicherungskopie",
+    "Notes":"Дані, що використовуються у разі втрати основних"
+  },
+  {
+    "ID":76,
+    "Ukrainian":"план відновлення після аварії",
+    "English":"disaster recovery plan",
+    "German":"Notfallwiederherstellungsplan",
+    "Notes":"Опис дій після серйозного збою"
+  },
+  {
+    "ID":77,
+    "Ukrainian":"виконання логіки на стороні клієнта",
+    "English":"client-side computation",
+    "German":"Clientseitige Berechnung",
+    "Notes":"Обчислення в браузері чи мобільному застосунку"
+  },
+  {
+    "ID":78,
+    "Ukrainian":"виконання логіки на стороні сервера",
+    "English":"server-side computation",
+    "German":"Serverseitige Berechnung",
+    "Notes":"Обчислення на серверному обладнанні"
+  },
+  {
+    "ID":79,
+    "Ukrainian":"цільова модель роботи IT",
+    "English":"target IT operating model",
+    "German":"Zielbetriebsmodell für IT",
+    "Notes":"Опис того, як має працювати IT-функція"
+  },
+  {
+    "ID":80,
+    "Ukrainian":"підключення зовнішніх сервісів",
+    "English":"integration of external services",
+    "German":"Einbindung externer Dienste",
+    "Notes":"Зв’язування систем через зовнішні сервіси"
+  },
+  {
+    "ID":81,
+    "Ukrainian":"локальна комп’ютерна мережа",
+    "English":"local area network",
+    "German":"Lokales Netzwerk (LAN)",
+    "Notes":"Мережа в межах одного офісу чи будівлі"
+  },
+  {
+    "ID":82,
+    "Ukrainian":"глобальна мережа організації",
+    "English":"wide area network",
+    "German":"Weitverkehrsnetz (WAN)",
+    "Notes":"Мережа між віддаленими офісами\/регіонами"
+  },
+  {
+    "ID":83,
+    "Ukrainian":"бездротова мережа",
+    "English":"wireless network",
+    "German":"Drahtloses Netzwerk",
+    "Notes":"Підключення без кабелю, через радіосигнал"
+  },
+  {
+    "ID":84,
+    "Ukrainian":"мережевий маршрутизатор",
+    "English":"network router",
+    "German":"Netzrouter",
+    "Notes":"Пристрій, що спрямовує трафік між мережами"
+  },
+  {
+    "ID":85,
+    "Ukrainian":"мережевий комутатор",
+    "English":"network switch",
+    "German":"Netzwerkswitch",
+    "Notes":"Пристрій, що з’єднує пристрої в локальній мережі"
+  },
+  {
+    "ID":86,
+    "Ukrainian":"міжмережевий екран",
+    "English":"network firewall",
+    "German":"Netzwerk-Firewall",
+    "Notes":"Система фільтрації вхідного\/вихідного трафіку"
+  },
+  {
+    "ID":87,
+    "Ukrainian":"протокол передавання даних",
+    "English":"data transfer protocol",
+    "German":"Protokoll zur Datenübertragung",
+    "Notes":"Узгоджені правила обміну інформацією"
+  },
+  {
+    "ID":88,
+    "Ukrainian":"адреса в мережі",
+    "English":"network address",
+    "German":"Netzwerkadresse",
+    "Notes":"Унікальний ідентифікатор пристрою в мережі"
+  },
+  {
+    "ID":89,
+    "Ukrainian":"логічна IP-адреса",
+    "English":"internet protocol address",
+    "German":"IP-Adresse",
+    "Notes":"Цифрова адреса в мережі TCP\/IP"
+  },
+  {
+    "ID":90,
+    "Ukrainian":"доменне ім’я",
+    "English":"domain name",
+    "German":"Domainname",
+    "Notes":"Людино-зрозуміле ім’я замість IP"
+  },
+  {
+    "ID":91,
+    "Ukrainian":"служба доменних імен",
+    "English":"domain name system",
+    "German":"Domain Name System (DNS)",
+    "Notes":"Перетворює доменні імена в IP-адреси"
+  },
+  {
+    "ID":92,
+    "Ukrainian":"затримка мережевого з’єднання",
+    "English":"network latency",
+    "German":"Netzwerklatenz",
+    "Notes":"Час відправлення й отримання відповіді"
+  },
+  {
+    "ID":93,
+    "Ukrainian":"пропускна здатність каналу",
+    "English":"network bandwidth",
+    "German":"Netzwerkbandbreite",
+    "Notes":"Кількість даних, що може пройти за секунду"
+  },
+  {
+    "ID":94,
+    "Ukrainian":"користувацький інтерфейс",
+    "English":"user interface",
+    "German":"Benutzeroberfläche",
+    "Notes":"Те, з чим взаємодіє користувач"
+  },
+  {
+    "ID":95,
+    "Ukrainian":"досвід користувача",
+    "English":"user experience",
+    "German":"Nutzungserlebnis",
+    "Notes":"Загальне враження від роботи з продуктом"
+  },
+  {
+    "ID":96,
+    "Ukrainian":"макет екрана",
+    "English":"screen layout",
+    "German":"Bildschirm-Layout",
+    "Notes":"Схематичне розташування елементів інтерфейсу"
+  },
+  {
+    "ID":97,
+    "Ukrainian":"прототип інтерфейсу",
+    "English":"interface prototype",
+    "German":"Prototyp der Benutzeroberfläche",
+    "Notes":"Чернетковий варіант дизайну для тестування"
+  },
+  {
+    "ID":98,
+    "Ukrainian":"дизайн-мова продукту",
+    "English":"product design language",
+    "German":"Produkt-Designsprache",
+    "Notes":"Узгоджений стиль і принципи оформлення"
+  },
+  {
+    "ID":99,
+    "Ukrainian":"адаптивний інтерфейс",
+    "English":"responsive interface",
+    "German":"Responsives Interface",
+    "Notes":"Інтерфейс, що підлаштовується під екрани"
+  },
+  {
+    "ID":100,
+    "Ukrainian":"доступність інтерфейсу для всіх",
+    "English":"accessibility of user interface",
+    "German":"Barrierefreiheit der Benutzeroberfläche",
+    "Notes":"Зручність для людей з різними потребами"
+  },
+  {
+    "ID":101,
+    "Ukrainian":"архітектурний шар даних",
+    "English":"data layer in architecture",
+    "German":"Datenschicht in der Architektur",
+    "Notes":"Рівень, що відповідає за збереження даних"
+  },
+  {
+    "ID":102,
+    "Ukrainian":"шар бізнес-логіки",
+    "English":"business logic layer",
+    "German":"Schicht der Geschäftslogik",
+    "Notes":"Реалізує правила предметної області"
+  },
+  {
+    "ID":103,
+    "Ukrainian":"презентаційний шар",
+    "English":"presentation layer",
+    "German":"Präsentationsschicht",
+    "Notes":"Відповідає за показ інформації користувачу"
+  },
+  {
+    "ID":104,
+    "Ukrainian":"багаторівнева архітектура",
+    "English":"multi-tier architecture",
+    "German":"Mehrschichtige Architektur",
+    "Notes":"Кілька логічних рівнів у системі"
+  },
+  {
+    "ID":105,
+    "Ukrainian":"подієво-орієнтована архітектура",
+    "English":"event-driven architecture",
+    "German":"Ereignisgesteuerte Architektur",
+    "Notes":"Реакція системи на події\/сигнали"
+  },
+  {
+    "ID":106,
+    "Ukrainian":"мікросервісна архітектура",
+    "English":"microservices architecture",
+    "German":"Microservices-Architektur",
+    "Notes":"Система з багатьох маленьких сервісів"
+  },
+  {
+    "ID":107,
+    "Ukrainian":"служба автентифікації",
+    "English":"authentication service",
+    "German":"Authentifizierungsdienst",
+    "Notes":"Окремий сервіс перевірки користувачів"
+  },
+  {
+    "ID":108,
+    "Ukrainian":"служба авторизації",
+    "English":"authorization service",
+    "German":"Autorisierungsdienst",
+    "Notes":"Окремий сервіс перевірки прав доступу"
+  },
+  {
+    "ID":109,
+    "Ukrainian":"централізований сервіс журналювання",
+    "English":"centralized logging service",
+    "German":"Zentraler Protokollierungsdienst",
+    "Notes":"Збирає логи з багатьох сервісів"
+  },
+  {
+    "ID":110,
+    "Ukrainian":"балансування навантаження",
+    "English":"load balancing",
+    "German":"Lastverteilung",
+    "Notes":"Розподіл запитів між кількома серверами"
+  },
+  {
+    "ID":111,
+    "Ukrainian":"горизонтальне масштабування",
+    "English":"horizontal scaling",
+    "German":"Horizontale Skalierung",
+    "Notes":"Додавання нових екземплярів сервісів"
+  },
+  {
+    "ID":112,
+    "Ukrainian":"вертикальне масштабування",
+    "English":"vertical scaling",
+    "German":"Vertikale Skalierung",
+    "Notes":"Посилення одного сервера (процесор, пам’ять)"
+  },
+  {
+    "ID":113,
+    "Ukrainian":"мобільний застосунок",
+    "English":"mobile application",
+    "German":"Mobile Anwendung",
+    "Notes":"Програма для смартфонів або планшетів"
+  },
+  {
+    "ID":114,
+    "Ukrainian":"нативний мобільний застосунок",
+    "English":"native mobile application",
+    "German":"Native Mobile Anwendung",
+    "Notes":"Створений під конкретну мобільну платформу"
+  },
+  {
+    "ID":115,
+    "Ukrainian":"кросплатформний мобільний застосунок",
+    "English":"cross-platform mobile application",
+    "German":"Plattformübergreifende Mobile Anwendung",
+    "Notes":"Працює на кількох мобільних ОС"
+  },
+  {
+    "ID":116,
+    "Ukrainian":"офлайн-режим роботи застосунку",
+    "English":"offline application mode",
+    "German":"Offline-Betriebsmodus",
+    "Notes":"Робота без постійного інтернету"
+  },
+  {
+    "ID":117,
+    "Ukrainian":"синхронізація даних між пристроями",
+    "English":"cross-device data synchronization",
+    "German":"Geräteübergreifende Datensynchronisation",
+    "Notes":"Узгодження даних на різних пристроях"
+  },
+  {
+    "ID":118,
+    "Ukrainian":"push-сповіщення на пристрій",
+    "English":"push notification to device",
+    "German":"Push-Benachrichtigung auf das Gerät",
+    "Notes":"Активне сповіщення від сервера до користувача"
+  },
+  {
+    "ID":119,
+    "Ukrainian":"аналітика використання застосунку",
+    "English":"application usage analytics",
+    "German":"Nutzungsanalytik der Anwendung",
+    "Notes":"Збір метрик про поведінку користувачів"
+  },
+  {
+    "ID":120,
+    "Ukrainian":"збір анонімної статистики",
+    "English":"anonymous statistics collection",
+    "German":"Sammlung anonymer Statistiken",
+    "Notes":"Збір даних без ідентифікації особи"
+  }
+]

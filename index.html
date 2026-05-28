@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoStack: UK-EN-DE glossary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        'teal-accent': '#01696f',
+                        'teal-hover': '#015a60',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style type="text/css">
+        :root {
+            --app-bg: #fcfcfc;
+            --text-main: #28251d;
+            --text-muted: #64748b;
+            --card-bg: #ffffff;
+            --card-border: #e2e8f0;
+            --input-bg: #ffffff;
+        }
+
+        .dark {
+            --app-bg: #111827;
+            --text-main: #e5e7eb;
+            --text-muted: #94a3b8;
+            --card-bg: #1b2436;
+            --card-border: #334155;
+            --input-bg: #0f172a;
+        }
+
+        body {
+            background-color: var(--app-bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .bento-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 32px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .bento-card:hover {
+            box-shadow: 0 20px 40px -15px rgba(1, 105, 111, 0.1);
+            transform: translateY(-4px);
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .shimmer {
+            animation: shimmer 2s infinite;
+        }
+
+        .result-animation-item {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.5s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .term-primary {
+            font-size: clamp(1.85rem, 2.2vw, 3.25rem);
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .term-secondary {
+            font-size: clamp(1.05rem, 1.2vw, 1.55rem);
+            line-height: 1.05;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .term-notes {
+            overflow-wrap: anywhere;
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .term-block {
+            min-height: 9.5rem;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        @media (max-width: 768px) {
+            .term-block {
+                min-height: auto;
+            }
+
+            .bento-card {
+                border-radius: 24px;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen selection:bg-teal-accent/20">
+    <header class="border-b border-[var(--card-border)] bg-[var(--card-bg)]/80 backdrop-blur-xl sticky top-0 z-50 transition-colors duration-300">
+        <div class="max-w-[960px] mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="bg-teal-accent text-white p-2.5 rounded-2xl shadow-lg shadow-teal-accent/20">
+                    <i data-lucide="languages" size="22"></i>
+                </div>
+                <div class="hidden sm:block">
+                    <h1 class="text-xl font-black tracking-tight leading-none text-[var(--text-main)]">
+                        LingoStack
+                    </h1>
+                    <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--text-muted)] mt-1.5 px-0.5">
+                        UK-EN-DE Glossary
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex items-center gap-2 border-r border-[var(--card-border)] pr-6 mr-2">
+                    <i data-lucide="user" size="14" class="text-teal-accent"></i>
+                    <span class="text-xs font-bold tracking-tight text-[var(--text-main)] opacity-80 underline decoration-teal-accent/30 decoration-2 underline-offset-4">
+                        Kateryna Yaroshchuk
+                    </span>
+                </div>
+
+                <button
+                    onclick="toggleDarkMode()"
+                    id="theme-toggle"
+                    class="p-3 bg-[var(--app-bg)] border border-[var(--card-border)] rounded-2xl text-[var(--text-main)] hover:scale-105 active:scale-95 transition-all shadow-sm"
+                    title="Toggle Appearance"
+                >
+                    <i data-lucide="moon" id="theme-icon" size="18"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-[960px] mx-auto px-6 py-16">
+        <section class="mb-20">
+            <div id="hero-content">
+                <h2 class="text-6xl md:text-8xl font-black text-[var(--text-main)] mb-8 tracking-tighter leading-tight">
+                    Lingo<span class="text-teal-accent">Stack.</span>
+                </h2>
+                <p class="text-xl text-[var(--text-muted)] max-w-lg leading-relaxed font-semibold">
+                    Advanced lexical engine developed by <span class="text-[var(--text-main)]">Kateryna Yaroshchuk</span>.
+                </p>
+            </div>
+        </section>
+
+        <div class="mb-6 relative">
+            <div class="relative group">
+                <div class="absolute inset-y-0 left-6 flex items-center pointer-events-none text-[var(--text-muted)] group-focus-within:text-teal-accent transition-colors">
+                    <i data-lucide="search" size="24" strokeWidth="2.5"></i>
+                </div>
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder='Press "/" to search dictionary...'
+                    oninput="handleSearchInput(event)"
+                    class="w-full h-20 pl-16 pr-16 bg-[var(--input-bg)] border-2 border-[var(--card-border)] rounded-[28px] focus:border-teal-accent focus:ring-8 focus:ring-teal-accent/5 outline-none transition-all text-xl font-bold text-[var(--text-main)] shadow-sm"
+                />
+
+                <div class="absolute inset-y-0 right-6 flex items-center gap-3">
+                    <button
+                        id="clear-btn"
+                        onclick="clearSearch()"
+                        class="hidden bg-[var(--card-border)] p-1.5 rounded-full text-[var(--text-muted)] hover:text-[var(--text-main)]"
+                    >
+                        <i data-lucide="x" size="16" strokeWidth="3"></i>
+                    </button>
+                    <div class="hidden sm:flex items-center justify-center w-8 h-8 rounded-lg border border-[var(--card-border)] text-[10px] font-black text-[var(--text-muted)]">
+                        /
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-between items-start gap-4 mb-12 px-2">
+            <div id="stats-container" class="flex items-center gap-2"></div>
+            <div id="error-container" class="hidden flex items-center gap-2 p-3 bg-red-500/10 border border-red-500/20 rounded-xl text-red-500 text-[10px] font-black uppercase tracking-widest">
+                <i data-lucide="info" size="14"></i> <span id="error-message"></span>
+            </div>
+        </div>
+
+        <div id="results-grid" class="min-h-[500px]"></div>
+    </main>
+
+    <footer class="max-w-[960px] mx-auto px-6 pb-20 border-t border-[var(--card-border)] pt-20 flex flex-col md:flex-row justify-between items-center gap-10">
+        <div class="flex items-center gap-4">
+            <span class="font-black text-xs uppercase tracking-widest text-[var(--text-muted)]">Built with precision © 2026</span>
+        </div>
+        <div class="text-center md:text-right">
+            <p class="text-[10px] font-black text-[var(--text-muted)] uppercase tracking-widest mb-1">Lead Developer</p>
+            <p class="text-xl font-black text-[var(--text-main)] underline decoration-teal-accent decoration-4 underline-offset-8">Kateryna Yaroshchuk</p>
+        </div>
+    </footer>
+
+        <script src="./script.js"></script>
+</body>
+</html>
